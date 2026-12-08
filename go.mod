@@ -2,7 +2,7 @@ module github.com/rokuosan/github-issue-cms
 
 go 1.26.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/go-rod/rod v0.116.2
